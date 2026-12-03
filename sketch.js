@@ -123,6 +123,15 @@ function setup() {
 	});
 	world.add(text);
 
+	var text = new Text({
+		text: 'star',
+		red: 200, green: 200, blue: 120,
+		side: 'double',
+		x: 0, y: 2.3, z: 0,
+		scaleX: 10, scaleY: 10, scaleZ: 15
+	});
+	world.add(text);
+
 
 	// create a plane to serve as our "ground"
 	var g = new Plane({x:0, y:-1, z:0, width:100, height:100, red:0, green:102, blue:153, rotationX:-90, metalness:0.25});
